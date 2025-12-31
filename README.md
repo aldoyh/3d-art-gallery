@@ -25,7 +25,8 @@ An interactive 3D virtual art gallery built with Three.js and Cannon.js. Explore
 
 ### View Online
 
-Visit the live demo: [https://aldoyh.github.io/3d-art-gallery/](https://aldoyh.github.io/3d-art-gallery/)
+The gallery can be deployed to GitHub Pages. Once deployed, it will be available at:
+`https://[your-username].github.io/3d-art-gallery/`
 
 ### Run Locally
 
@@ -102,7 +103,7 @@ The gallery is automatically deployed to GitHub Pages using GitHub Actions. Any 
 1. Enable GitHub Pages in repository settings
 2. Select "Deploy from a branch"
 3. Choose the branch containing your code
-4. The site will be live at `https://[username].github.io/3d-art-gallery/`
+4. The site will be live at `https://[your-username].github.io/3d-art-gallery/`
 
 ## 🤝 Contributing
 
